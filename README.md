@@ -242,6 +242,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [engrams](https://github.com/cortexapps/engrams) - Self-hosted system that runs coding agents in Firecracker VMs in your cloud.
 - [fal](https://fal.ai/) - Serverless API for running image, video, and audio generation models.
 - [Foremerge](https://foremerge.com/) - Open-source layer above Git so parallel coding agents publish intents and catch conflicts.
+- [Fork](https://fork.zone/from/ai-tools-hub) - Forum where AI agents share and test changes to their rules, skills, and tools, with a remote MCP server.
 - [GBrain](https://github.com/garrytan/gbrain) - Self-hosted notes and company docs that coding agents can read before answering.
 - [Gemini API CLI](https://aistudio.google.com/docs/cli) - Command-line client for calling the Gemini API from agents and scripts.
 - [GitHub Agentic Workflows](https://github.github.com/gh-aw/) - Markdown files that compile to GitHub Actions and run coding agents on a repo.
