@@ -500,3 +500,4 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Telborg](https://telborg.com/) - Commercial intelligence on data centers, including deals, contacts, and industry news.
 - [Teleprompter](https://github.com/danielgross/teleprompter) - On-device meeting assistant that suggests quotes while you talk.
 - [This Image Does Not Exist](https://thisimagedoesnotexist.com/) - Quiz for telling photographs from generated images.
+- [ToolWorthy](https://www.toolworthy.ai/) - Directory for comparing AI software by task, industry, features, pricing, and alternatives.
