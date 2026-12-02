@@ -443,6 +443,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Pulse](https://pulsecorp.co) - Runs AI-moderated customer interviews for market research.
 - [QuestionPunk](https://www.questionpunk.com/) - Builds surveys and runs AI-moderated voice and chat interviews that ask follow-up questions, with response reports and cross-tabs.
 - [Recast Studio](https://recast.studio) - Repurposes podcasts into marketing clips and posts.
+- [Revenue Scout](https://revenuescout.ai/) - Finds public buying conversations and drafts replies for manual review and posting.
 - [Seventh Sense](https://www.theseventhsense.com/) - Picks send times for marketing email.
 - [Smartly](https://www.smartly.io/) - Creates and optimizes social ads.
 - [Taplio](https://taplio.com/) - Writes and schedules LinkedIn posts.
