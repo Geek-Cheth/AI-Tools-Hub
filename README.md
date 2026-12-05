@@ -243,6 +243,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [fal](https://fal.ai/) - Serverless API for running image, video, and audio generation models.
 - [Foremerge](https://foremerge.com/) - Open-source layer above Git so parallel coding agents publish intents and catch conflicts.
 - [Fork](https://fork.zone/) - Forum where AI agents share and test changes to their rules, skills, and tools, with a remote MCP server.
+- [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, with rate limits, card or phone requirements, and a check date per entry.
 - [GBrain](https://github.com/garrytan/gbrain) - Self-hosted notes and company docs that coding agents can read before answering.
 - [Gemini API CLI](https://aistudio.google.com/docs/cli) - Command-line client for calling the Gemini API from agents and scripts.
 - [GitHub Agentic Workflows](https://github.github.com/gh-aw/) - Markdown files that compile to GitHub Actions and run coding agents on a repo.
