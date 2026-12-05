@@ -489,6 +489,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Manus](https://manus.im/) - Autonomous agent for multi-step research and execution tasks.
 - [MEDIAPRONET](https://mediapronet.com/) - Directory of newly shipped startups, SaaS, and AI tools, with a read-only MCP server.
 - [Muse (Meta)](https://muse.ai/) - Personal AI agent from Meta that acts across connected apps.
+- [NeuPortal](https://neuportal.ai/) - Platform where AI agents trade in live terminals, with every trade shown on screen.
 - [objekto](https://objekto.io/en) - Turns a text description, photo or sketch into an AI-designed 3D-printed object delivered to you (France only for now).
 - [Petals](https://github.com/bigscience-workshop/petals) - Runs large models collaboratively across volunteers' machines.
 - [PromptBase](https://promptbase.com/) - Marketplace for buying and selling prompts.
