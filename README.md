@@ -229,7 +229,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Qoder Forge](https://blog.qoder.com/qoder-forge) - Goal-driven workflow where agents plan, build, test, and review a feature, then return evidence to check against your requirements.
 - [Qodo Gen](https://www.qodo.ai/) - IDE plugin that generates code and tests.
 - [Qodo Merge](https://www.qodo.ai/features/qodo-git/) - Reviews pull requests and assists with merges.
-- [Replit](https://replit.com/) - Agents that build and test apps.
+- [Replit](https://replit.com/) - Browser IDE whose agents build, test, and deploy full-stack apps.
 - [Roblox GUI Maker](https://robloxguimaker.dev/) - Turns a prompt into a Roblox ScreenGui layout with desktop and mobile preview.
 - [TurboPilot](https://github.com/ravenscroftj/turbopilot) - Self-hosted completion server that runs a code model locally.
 - [v0](https://v0.app/) - Generates React and Tailwind UI from prompts.
@@ -455,7 +455,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Brandwatch](https://www.brandwatch.com/) - Social listening and consumer research for marketing teams.
 - [Clearbit](https://clearbit.com/) - Enriches leads with company and contact data.
 - [Contentstack Canoe](https://canoe.contentstack.com/) - Checks how major chat assistants describe a brand and what to change.
-- [hiCreator](https://hicreator.ai/) - Turns a product link into an influencer campaign, finding creators and handling outreach, contracts, and payouts; full automation needs a $999/month plan.
+- [hiCreator](https://hicreator.ai/) - Turns a product link into an influencer campaign, finding creators and handling outreach, contracts, and payouts.
 - [Jacquard](https://www.jacquard.com/) - Generates and optimizes brand and campaign copy; formerly Phrasee.
 - [Jasper AI](https://www.jasper.ai/) - Generates blogs, emails, and ad copy for marketing teams.
 - [Kamply](https://kamplyapp.com) - Mac app that drafts on-brand social posts, carousels, reels, ads, and decks.
