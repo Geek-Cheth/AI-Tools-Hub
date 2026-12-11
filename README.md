@@ -403,6 +403,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [ScaleReach](https://www.scalereach.ai) - Turns long videos into vertical clips with captions and face tracking.
 - [Seedance 2.5 (ByteDance)](https://seed.bytedance.com/en/seedance2_5) - ByteDance Seed's video model for 30-second clips with audio and multimodal references.
 - [Synthesia](https://www.synthesia.io/) - Creates presenter videos from a script.
+- [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4.
 - [VEED Fabric H3](https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api) - API model that turns an image and an audio file into a lip-synced talking video, with prompt control over emotion and camera.
 
 ## 🎧 Generative AI for Audio
