@@ -287,6 +287,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [PydanticAI](https://pydantic.dev/docs/ai/overview/) - Python agent framework with typed tools, dependencies, and structured outputs.
 - [Singlebase](https://singlebase.io/) - Database and backend platform for AI agents and application builders.
 - [smolagents](https://github.com/huggingface/smolagents) - Hugging Face library of small, readable agent loops and tool calls.
+- [SoldFetch](https://soldfetch.com/) - Hosted MCP server and REST API for searching public eBay sold and active listings, browsing categories, and retrieving item details.
 - [Spacefast](https://spacefast.com/) - Hosting for sites and apps an agent publishes, with versions, rollback, and a CLI or MCP.
 - [Stenography](https://stenography.dev/) - Generates documentation from source code.
 - [T3 Code](https://t3.codes/) - Open-source app to run Claude Code, Codex, Cursor, and other coding agents from one desktop, web, or mobile interface.
