@@ -240,6 +240,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Agent QA](https://github.com/vostride/agent-qa) - QA agent for natural-language web and mobile regression tests, with memory of past runs.
 - [Agent S (Simular)](https://github.com/simular-ai/agent-s) - Open-source computer-use agent that operates desktop applications.
 - [AI Kernel Explorer](https://github.com/mathiscode/ai-kernel-explorer) - Explores the Linux kernel source with AI-generated summaries.
+- [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Local MCP server that returns Solana token price, liquidity, mint and freeze authority, holder concentration and a RugCheck score, and decodes 50 common Solana errors. Free, MIT, no API key.
 - [Browser Use](https://github.com/browser-use/browser-use) - Open-source library for letting a model click, type, and navigate in a browser.
 - [Browserbase](https://www.browserbase.com/) - Hosted headless browsers for web agents, with sessions and stealth.
 - [Buddy MCP](https://buddy.works/agents) - Remote MCP server so coding agents can run Buddy pipelines, deployments, and sandboxes.
