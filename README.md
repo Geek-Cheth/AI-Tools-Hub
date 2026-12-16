@@ -259,6 +259,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [GitHub Agentic Workflows](https://github.github.com/gh-aw/) - Markdown files that compile to GitHub Actions and run coding agents on a repo.
 - [gpt4all](https://github.com/nomic-ai/gpt4all) - Local chatbot trained on curated assistant conversations, including code.
 - [Haystack](https://haystack.deepset.ai/) - Framework for agents, semantic search, and question answering over language models.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health directory with 5 installable SKILL.md agent skills, 16 core (41 total) browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI units), and a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp); informational, non-diagnostic (CC BY 4.0).
 - [Hoplite](https://hoplite.sh/) - Runs a planned team of coding agents in parallel, each in its own cloud sandbox and branch.
 - [Jev (TypeSafe AI)](https://typesafe.ai/) - Returns typed decisions with confidence scores for software to act on.
 - [Keploy](https://keploy.io/) - Open-source tool that turns recorded user traffic into test cases and stubs.
