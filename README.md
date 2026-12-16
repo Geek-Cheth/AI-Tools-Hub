@@ -261,7 +261,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Haystack](https://haystack.deepset.ai/) - Framework for agents, semantic search, and question answering over language models.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health directory with 5 installable SKILL.md agent skills, 16 core (41 total) browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI units), and a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp); informational, non-diagnostic (CC BY 4.0).
 - [Hoplite](https://hoplite.sh/) - Runs a planned team of coding agents in parallel, each in its own cloud sandbox and branch.
-- [Inola](https://inola.ai/) - One API for routine decisions, answers backed by source quotes, and prompt injection checks. Permanent free plan, no card.
+- [Inola](https://inola.ai/) - API of task-specific models for document decisions, quote-backed answers, and prompt injection checks.
 - [Jev (TypeSafe AI)](https://typesafe.ai/) - Returns typed decisions with confidence scores for software to act on.
 - [Keploy](https://keploy.io/) - Open-source tool that turns recorded user traffic into test cases and stubs.
 - [LandingAI ADE](https://landing.ai/) - API that parses documents and extracts structured fields with layout-aware grounding.
