@@ -393,6 +393,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Kling AI](https://kling.ai/) - Kuaishou's text-to-video and image-to-video studio, including Kling Image 4.0.
 - [Luma Dream Machine](https://lumalabs.ai/app) - Luma's web app and API for generating cinematic video.
 - [MAGI-2 (Sand.ai)](https://sand.ai/) - Sand.ai's video model for 30-second 1080p clips with synced audio, from text, image, or video prompts.
+- [Magic Hour](https://magichour.ai/) - Browser studio for AI video, image, and audio tools like image-to-video and lip sync, with a developer API.
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) - MiniMax's open-weight video model that generates video with audio from text, first and last frames, or reference inputs.
 - [OpenAI Sora](https://openai.com/index/sora/) - OpenAI's video generation model for clips from prompts and references.
 - [Opus Clip](https://www.opus.pro/) - Turns long videos and podcasts into captioned short clips.
