@@ -75,7 +75,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Mistral AI](https://mistral.ai/) - European model lab offering open-weight and hosted language models; its chat and coding agent is now Mistral Vibe (formerly Le Chat).
 - [Muse Spark Open (Meta)](https://dev.meta.ai/models/muse-spark-open) - Meta's open-weight multimodal model for coding and agent workflows.
 - [Ollama](https://ollama.com/) - Local runner for open language models, with a simple CLI and API.
-- [OpenAI API](https://developers.openai.com/api/docs) - API for OpenAI models, including GPT-6.2 Astra and Sol for reasoning and coding.
+- [OpenAI API](https://developers.openai.com/api/docs) - API for OpenAI models, including GPT-6.3 Astra and Sol for reasoning and coding.
 - [OpenRouter](https://openrouter.ai/) - Single API that routes requests across many frontier and open-weight language models.
 - [Phi (Microsoft)](https://azure.microsoft.com/en-us/products/phi) - Microsoft's compact open and Azure-hosted models for efficient inference.
 - [Qwen](https://chat.qwen.ai/) - Alibaba's open-weight and hosted language models for chat, coding, and multimodal work, including Qwen4-Max and the Qwen4 open weights, starting with Qwen4-35B-A3B.
@@ -145,6 +145,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 
 - [aiPDF](https://aipdf.ai/) - Asks questions about uploaded documents.
 - [Chat With PDF by Copilot.us](https://copilot.us/apps/chat-with-pdf) - Chats with one or more PDFs at the same time.
+- [Claude Duet](https://claude.com/product/claude-duet) - Anthropic's proactive work agent that sends morning briefs, follows up on tasks, and acts in connected apps with approval.
 - [CreateEasily](https://createeasily.com/) - Transcribes audio and video files to text.
 - [Cuey](https://cuey.io/) - Compares answers from ChatGPT, Claude, and Gemini in one chat.
 - [Elephas](https://elephas.app/) - Personal writing and knowledge assistant for the Mac.
@@ -162,6 +163,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Scape](https://scape.app/) - Desktop email client that drafts replies from mail, calendar, and local meeting recordings.
 - [Taskade](https://www.taskade.com/) - Outlines tasks, notes, and mind maps with AI assistance.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns videos, audio, and YouTube links into searchable transcripts.
+- [Weaver](https://weaver.app/) - Email and calendar assistant that tracks ongoing threads, pulls out to-dos, and drafts replies for you to approve.
 - [Zapier Agents](https://zapier.com/agents) - No-code agents that take actions across Zapier's connected apps.
 
 ### Meeting Assistants
@@ -306,9 +308,9 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Adobe Firefly](https://firefly.adobe.com/) - Adobe's generative image models, built into Creative Cloud.
 - [DALL·E 3](https://openai.com/dall-e-3/) - OpenAI's text-to-image model, with strong prompt following.
 - [Flux](https://bfl.ai/) - Black Forest Labs models for image, video, audio, and action.
-- [Gemini Image](https://deepmind.google/models/gemini-image/) - Google's current text-to-image model, the successor to Imagen.
+- [Gemini Image](https://deepmind.google/models/gemini-image/) - Google's current text-to-image model (now Nano Banana 3), with image layers and 8K upscaling.
 - [Ideogram](https://ideogram.ai/) - Text-to-image model known for rendering typography and design layouts; 4.6 does precise multi-step edits at native 4K.
-- [Midjourney](https://www.midjourney.com/) - Image generation lab and product for prompt-based artwork.
+- [Midjourney](https://www.midjourney.com/) - Image generation lab and product for prompt-based artwork, now on V9 with a thinking mode and a 4K upscaler.
 - [Recraft](https://www.recraft.ai/) - Image generator with brand controls and vector-friendly output.
 - [Stable Diffusion](https://huggingface.co/CompVis/stable-diffusion-v1-4) - Open text-to-image diffusion family, with many community checkpoints.
 - [World Labs](https://worldlabs.ai/) - Lab building models that perceive and generate 3D worlds.
@@ -335,6 +337,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [APPLORE](https://applore.app/ai-app-icon-generator) - Generates app icons and browses a library of existing ones.
 - [Brandmark](https://brandmark.io/) - Designs logo concepts from a brief.
 - [Canva](https://www.canva.com/) - Design suite with AI image, copy, and layout tools.
+- [Cora by Canva](https://www.canva.com/canva-cora/) - Canva's AI creative assistant that researches, writes, and designs complete, editable projects.
 - [CoverNice](https://covernice.com/) - Builds print-ready paperback covers, including spine width, bleed, and an ebook cover.
 - [Gamma](https://gamma.app/) - Generates presentations and web pages from an outline.
 - [Google Stitch](https://stitch.google.com/) - Google's AI design tool that generates mobile and web app UIs from a prompt.
@@ -418,9 +421,11 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Azure Speech](https://azure.microsoft.com/en-us/products/ai-foundry/tools/speech) - Microsoft's cloud speech service for neural text-to-speech and related voice APIs.
 - [Bark](https://github.com/suno-ai/bark) - Transformer model that generates speech and other audio from text.
 - [Cartesia](https://cartesia.ai/) - Low-latency voice models for real-time voice agents.
+- [Cohere Transcribe 2](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) - Cohere's open-weight (Apache 2.0) speech recognition models in 2B and 450M Nano sizes.
 - [Descript AI Speech](https://www.descript.com/ai-voices) - Clones an authorized voice and regenerates speech inside Descript; formerly Overdub.
 - [ElevenLabs](https://elevenlabs.io/) - Voice cloning, speech synthesis, and speech-to-text.
 - [Gemini 3.8 Live](https://aistudio.google.com/docs/models/gemini-3.8-live) - Low-latency audio-to-audio model for real-time voice agents.
+- [Gemini Transcribe 1](https://deepmind.google/models/model-cards/gemini-transcribe-1/) - Google's speech-to-text models for recordings up to 8 hours and live streams, in up to 93 languages.
 - [GPT-Live-1](https://developers.openai.com/api/docs/models/gpt-live-1) - OpenAI full-duplex voice model for real-time listen-and-speak agents.
 - [iSpeech](https://www.ispeech.org/) - Text-to-speech service with many languages and voices.
 - [MAI-Voice-2.1 (Microsoft)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices) - Microsoft's expressive multilingual text-to-speech model on Azure Speech.
@@ -443,6 +448,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Ecrett Music](https://ecrettmusic.com) - Creates royalty-free background music for videos.
 - [Harmonai](https://www.harmonai.org/) - Community project that releases open-source generative audio tools.
 - [Loudly](https://www.loudly.com) - Generates music and shares it with other creators.
+- [Magenta RealTime 3](https://magenta.withgoogle.com/mrt3) - Google's open-weight live accompaniment model that follows your playing locally on compatible Apple silicon Macs.
 - [Mubert](https://mubert.com) - Generates realtime background music for apps and video.
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - Google Research model that generates music from a text description.
 - [Seed Audio 1.5 (ByteDance)](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) - Generates music, dialogue, and sound effects from text, audio, or video references, with separate tracks you can edit.
