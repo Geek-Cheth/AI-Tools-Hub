@@ -468,6 +468,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Clearbit](https://clearbit.com/) - Enriches leads with company and contact data.
 - [Contentstack Canoe](https://canoe.contentstack.com/) - Checks how major chat assistants describe a brand and what to change.
 - [hiCreator](https://hicreator.ai/) - Turns a product link into an influencer campaign, finding creators and handling outreach, contracts, and payouts.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes advertising and analytics data connected to an Improvado workspace, creates charts, and schedules reports.
 - [Jacquard](https://www.jacquard.com/) - Generates and optimizes brand and campaign copy; formerly Phrasee.
 - [Jasper AI](https://www.jasper.ai/) - Generates blogs, emails, and ad copy for marketing teams.
 - [Kamply](https://kamplyapp.com) - Mac app that drafts on-brand social posts, carousels, reels, ads, and decks.
