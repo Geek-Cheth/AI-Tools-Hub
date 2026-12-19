@@ -472,6 +472,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Jacquard](https://www.jacquard.com/) - Generates and optimizes brand and campaign copy; formerly Phrasee.
 - [Jasper AI](https://www.jasper.ai/) - Generates blogs, emails, and ad copy for marketing teams.
 - [Kamply](https://kamplyapp.com) - Mac app that drafts on-brand social posts, carousels, reels, ads, and decks.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connects AI agents to market monitoring, approved LinkedIn scheduling, prospect qualification by offer, and sales opportunity tracking.
 - [MarketMuse](https://www.siteimprove.com/marketmuse/) - Plans and scores SEO content; now part of Siteimprove.
 - [Mutiny](https://www.mutinyhq.com/) - Personalizes website content to improve conversion.
 - [Naise AI](https://naise.ai/) - Drafts and schedules social content, outreach, and reports from a brief.
