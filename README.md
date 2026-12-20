@@ -160,6 +160,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Rakazo](https://rakazo.com/) - Open-source personal agents that run on your machine with your own model keys.
 - [Recall](https://www.recall.it/) - Saves and summarizes pages, then retrieves them later.
 - [Remio](https://remio.ai/) - Local-first desktop app that indexes files, mail, and notes for personal search.
+- [ReMynd](https://remyndai.com/) - macOS desktop app with local photographic memory that captures focused windows and runs local audio transcription for you and your AI agents.
 - [Scape](https://scape.app/) - Desktop email client that drafts replies from mail, calendar, and local meeting recordings.
 - [Taskade](https://www.taskade.com/) - Outlines tasks, notes, and mind maps with AI assistance.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns videos, audio, and YouTube links into searchable transcripts.
