@@ -477,6 +477,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Mutiny](https://www.mutinyhq.com/) - Personalizes website content to improve conversion.
 - [Naise AI](https://naise.ai/) - Drafts and schedules social content, outreach, and reports from a brief.
 - [NotFair](https://notfair.co) - Connects an agent to a Google Ads account to diagnose performance and apply approved changes.
+- [Orkas](https://orkas.ai/) - Uses desktop agents to review store data and suggest changes to product listings.
 - [Persuva](https://persuva.ai) - Writes ad copy intended to convert.
 - [pitchboom.io](https://pitchboom.io) - Turns a product URL or short brief into voiced video ads in common social aspect ratios.
 - [Postwise](https://postwise.ai/) - Drafts and schedules posts for growing a social following.
