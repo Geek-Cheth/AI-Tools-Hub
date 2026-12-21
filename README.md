@@ -217,7 +217,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Gemini CLI](https://geminicli.com/) - Open-source terminal agent for Gemini models.
 - [GitHub Copilot](https://github.com/features/copilot) - Suggests code, chats, and reviews pull requests in IDEs and on GitHub.
 - [Google Antigravity](https://antigravity.google/) - Google's agent-first development platform, with an IDE, CLI, SDK, and desktop app.
-- [Goose](https://block.github.io/goose/) - Open-source local coding agent from Block that reuses existing model subscriptions.
+- [Goose](https://goose-docs.ai/) - Open-source agent that edits code and runs tools from a desktop app or terminal.
 - [GPT-Code UI](https://github.com/ricklamers/gpt-code-ui) - Open-source interface for running a code interpreter against a language model.
 - [Imagera Code](https://imagera.ai/code) - Terminal coding agent that edits a project and runs tests across several model providers.
 - [Kiro](https://kiro.dev/) - AWS's agentic development tool where agents plan, build, review, and verify engineering work across IDE, CLI, web, and mobile.
@@ -310,9 +310,9 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 ### Image Generation Models
 
 - [Adobe Firefly](https://firefly.adobe.com/) - Adobe's generative image models, built into Creative Cloud.
-- [DALL·E 3](https://openai.com/dall-e-3/) - OpenAI's text-to-image model, with strong prompt following.
 - [Flux](https://bfl.ai/) - Black Forest Labs models for image, video, audio, and action.
 - [Gemini Image](https://deepmind.google/models/gemini-image/) - Google's current text-to-image model (now Nano Banana 3), with image layers and 8K upscaling.
+- [GPT-Image-2.6 Sunburst](https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst) - OpenAI's image model generates and edits images from text prompts and reference images.
 - [Ideogram](https://ideogram.ai/) - Text-to-image model known for rendering typography and design layouts; 4.6 does precise multi-step edits at native 4K.
 - [Midjourney](https://www.midjourney.com/) - Image generation lab and product for prompt-based artwork, now on V9 with a thinking mode and a 4K upscaler.
 - [Recraft](https://www.recraft.ai/) - Image generator with brand controls and vector-friendly output.
@@ -402,7 +402,6 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [MAGI-2 (Sand.ai)](https://sand.ai/) - Sand.ai's video model for 30-second 1080p clips with synced audio, from text, image, or video prompts.
 - [Magic Hour](https://magichour.ai/) - Browser studio for AI video, image, and audio tools like image-to-video and lip sync, with a developer API.
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) - MiniMax's open-weight video model that generates video with audio from text, first and last frames, or reference inputs.
-- [OpenAI Sora](https://openai.com/index/sora/) - OpenAI's video generation model for clips from prompts and references.
 - [Opus Clip](https://www.opus.pro/) - Turns long videos and podcasts into captioned short clips.
 - [Pexo](https://pexo.ai/) - Conversational agent that turns a URL, file, or idea into a finished video.
 - [Pika](https://pika.art/) - Creator studio for AI video, image, and audio.
@@ -438,11 +437,13 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Qwen-Audio 3.1 Realtime Plus](https://docs.qwencloud.com/developer-guides/speech/qwen-audio-realtime) - Alibaba's realtime speech-to-speech model for voice assistants, with tool calling.
 - [Resemble AI](https://www.resemble.ai/) - Real-time voice cloning and speech synthesis.
 - [Respeecher](https://www.respeecher.com/) - Voice cloning for film, games, and other production work.
+- [Rumble-2-Flash](https://huggingface.co/Reson8/Rumble-2-Flash) - Reson8's open-weight speech recognition model transcribes audio and detects the spoken language automatically.
 - [TorToiSe](https://github.com/neonbjb/tortoise-tts) - Multi-voice text-to-speech system tuned for quality.
 - [VALL-E X](https://github.com/Plachtaa/VALL-E-X) - Research model for cross-lingual speech synthesis.
 - [Veritone Voice](https://www.veritonevoice.com/) - Custom voice cloning for media and branded narration.
 - [Voxtral (Mistral)](https://docs.mistral.ai/studio/audio/overview) - Mistral models for transcription, text-to-speech, and realtime voice.
 - [WellSaid](https://www.wellsaid.io/) - Voiceover studio for training and corporate narration.
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Transcribes audio locally with Whisper models and prints timestamps for each segment.
 
 ### Music Composition
 
