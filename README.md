@@ -66,6 +66,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Gemma](https://deepmind.google/models/gemma/) - Open models from Google for experimentation, fine-tuning, and lightweight deployment.
 - [Google AI Studio / Gemini API](https://ai.google.dev/) - APIs and tooling for Gemini models, including Gemini 4 Neon, Carbon, and Hydrogen, plus Gemini 4 Live and Live Translate for realtime audio and translation in 70+ languages, and Genie 4 for realtime interactive worlds.
 - [Groq](https://groq.com/) - Low-latency inference cloud for open models, with an OpenAI-compatible API.
+- [Imagera LLM API](https://imagera.ai/llm-api) - Routes requests to multiple language models through one OpenAI-compatible endpoint.
 - [Inkling (Thinking Machines)](https://thinkingmachines.ai/inkling/) - Thinking Machines' open-weight multimodal model family, including Inkling 2 Mini, a 26B model that runs on a laptop, and can be fine-tuned on Tinker.
 - [Kimi (Moonshot AI)](https://www.kimi.com/) - Moonshot's assistant and API for coding and agent tasks.
 - [LLaMA (Meta Llama)](https://ai.meta.com/llama/) - Meta's family of open-weight large language models.
