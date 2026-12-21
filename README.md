@@ -66,6 +66,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Gemma](https://deepmind.google/models/gemma/) - Open models from Google for experimentation, fine-tuning, and lightweight deployment.
 - [Google AI Studio / Gemini API](https://ai.google.dev/) - APIs and tooling for Gemini models, including Gemini 4 Neon, Carbon, and Hydrogen, plus Gemini 4 Live and Live Translate for realtime audio and translation in 70+ languages, and Genie 4 for realtime interactive worlds.
 - [Groq](https://groq.com/) - Low-latency inference cloud for open models, with an OpenAI-compatible API.
+- [Imagera LLM API](https://imagera.ai/llm-api) - Routes requests to multiple language models through one OpenAI-compatible endpoint.
 - [Inkling (Thinking Machines)](https://thinkingmachines.ai/inkling/) - Thinking Machines' open-weight multimodal model family, including Inkling 2 Mini, a 26B model that runs on a laptop, and can be fine-tuned on Tinker.
 - [Kimi (Moonshot AI)](https://www.kimi.com/) - Moonshot's assistant and API for coding and agent tasks.
 - [LLaMA (Meta Llama)](https://ai.meta.com/llama/) - Meta's family of open-weight large language models.
@@ -138,6 +139,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Quick Creator](https://quickcreator.io) - Blog platform that drafts SEO-oriented posts.
 - [QuillBot](https://quillbot.com) - Paraphrases and rewrites existing text.
 - [Rytr](https://rytr.me/) - Writing assistant for short marketing and content drafts.
+- [Unive AI](https://unive.ai/) - Reviews college application essays and suggests revisions to specific passages.
 - [Wordtune](https://www.wordtune.com/) - Rewrites sentences to adjust tone and clarity.
 - [Yomu](https://www.yomu.ai) - Writing assistant for students and academic papers.
 
@@ -160,6 +162,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Rakazo](https://rakazo.com/) - Open-source personal agents that run on your machine with your own model keys.
 - [Recall](https://www.recall.it/) - Saves and summarizes pages, then retrieves them later.
 - [Remio](https://remio.ai/) - Local-first desktop app that indexes files, mail, and notes for personal search.
+- [ReMynd](https://remyndai.com/) - Lets you and your AI agents search past window activity and call transcripts on a Mac.
 - [Scape](https://scape.app/) - Desktop email client that drafts replies from mail, calendar, and local meeting recordings.
 - [Taskade](https://www.taskade.com/) - Outlines tasks, notes, and mind maps with AI assistance.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns videos, audio, and YouTube links into searchable transcripts.
@@ -472,10 +475,12 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Jacquard](https://www.jacquard.com/) - Generates and optimizes brand and campaign copy; formerly Phrasee.
 - [Jasper AI](https://www.jasper.ai/) - Generates blogs, emails, and ad copy for marketing teams.
 - [Kamply](https://kamplyapp.com) - Mac app that drafts on-brand social posts, carousels, reels, ads, and decks.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connects AI assistants to a sales workspace to score prospects and track deals.
 - [MarketMuse](https://www.siteimprove.com/marketmuse/) - Plans and scores SEO content; now part of Siteimprove.
 - [Mutiny](https://www.mutinyhq.com/) - Personalizes website content to improve conversion.
 - [Naise AI](https://naise.ai/) - Drafts and schedules social content, outreach, and reports from a brief.
 - [NotFair](https://notfair.co) - Connects an agent to a Google Ads account to diagnose performance and apply approved changes.
+- [Orkas](https://orkas.ai/) - Uses desktop agents to review store data and suggest changes to product listings.
 - [Persuva](https://persuva.ai) - Writes ad copy intended to convert.
 - [pitchboom.io](https://pitchboom.io) - Turns a product URL or short brief into voiced video ads in common social aspect ratios.
 - [Postwise](https://postwise.ai/) - Drafts and schedules posts for growing a social following.
