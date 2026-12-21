@@ -233,6 +233,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Qodo Merge](https://www.qodo.ai/features/qodo-git/) - Reviews pull requests and assists with merges.
 - [Replit](https://replit.com/) - Browser IDE whose agents build, test, and deploy full-stack apps.
 - [Roblox GUI Maker](https://robloxguimaker.dev/) - Turns a prompt into a Roblox ScreenGui layout with desktop and mobile preview.
+- [Seele AI](https://www.seeles.ai/) - Generates 2D and 3D game projects from descriptions and runs them in the browser for playtesting.
 - [TurboPilot](https://github.com/ravenscroftj/turbopilot) - Self-hosted completion server that runs a code model locally.
 - [v0](https://v0.app/) - Generates React and Tailwind UI from prompts.
 - [Whiteboard](https://dev.fast/) - Open-source desktop canvas where people and coding agents move from diagrams to code.
