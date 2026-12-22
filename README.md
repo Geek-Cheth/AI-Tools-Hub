@@ -69,6 +69,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Imagera LLM API](https://imagera.ai/llm-api) - Routes requests to multiple language models through one OpenAI-compatible endpoint.
 - [Inkling (Thinking Machines)](https://thinkingmachines.ai/inkling/) - Thinking Machines' open-weight multimodal model family, including Inkling 2 Mini, a 26B model that runs on a laptop, and can be fine-tuned on Tinker.
 - [Kimi (Moonshot AI)](https://www.kimi.com/) - Moonshot's assistant and API for coding and agent tasks.
+- [Kunavo](https://kunavo.com/) - Prepaid gateway for chat and media APIs with usage reports per API key.
 - [LLaMA (Meta Llama)](https://ai.meta.com/llama/) - Meta's family of open-weight large language models.
 - [LM Studio](https://lmstudio.ai/) - Desktop app for downloading, chatting with, and serving local open models.
 - [Mercury (Inception)](https://www.inceptionlabs.ai/) - Inception's diffusion language models for fast reasoning and agents.
