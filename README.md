@@ -11,7 +11,7 @@ Welcome to the **AI Tools Hub**, your curated gateway to the cutting edge of Art
 > - ✨ Spark your imagination
 > - 🌐 Connect with the AI community
 
-Join the community! Contribute your favorite AI tools and help us grow. Found something amazing? Submit a PR! 🌟
+Join the community! Contribute your favorite AI tools and help us grow. Found something amazing? [Read the contribution guide](CONTRIBUTING.md) and submit a PR! 🌟
 
 ## Contents
 
