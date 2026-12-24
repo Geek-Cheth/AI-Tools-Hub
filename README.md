@@ -165,7 +165,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Remio](https://remio.ai/) - Local-first desktop app that indexes files, mail, and notes for personal search.
 - [ReMynd](https://remyndai.com/) - Lets you and your AI agents search past window activity and call transcripts on a Mac.
 - [Scape](https://scape.app/) - Desktop email client that drafts replies from mail, calendar, and local meeting recordings.
-- [Taskade](https://www.taskade.com/) - Outlines tasks, notes, and mind maps with AI assistance.
+- [Taskade](https://www.taskade.com/) - Builds a running app from one prompt with Taskade Genesis, in a workspace for projects, AI agents, and automations.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns videos, audio, and YouTube links into searchable transcripts.
 - [Weaver](https://weaver.app/) - Email and calendar assistant that tracks ongoing threads, pulls out to-dos, and drafts replies for you to approve.
 - [Zapier Agents](https://zapier.com/agents) - No-code agents that take actions across Zapier's connected apps.
