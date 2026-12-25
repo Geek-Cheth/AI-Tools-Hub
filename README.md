@@ -403,6 +403,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Luma Dream Machine](https://lumalabs.ai/app) - Luma's web app and API for generating cinematic video.
 - [MAGI-2 (Sand.ai)](https://sand.ai/) - Sand.ai's video model for 30-second 1080p clips with synced audio, from text, image, or video prompts.
 - [Magic Hour](https://magichour.ai/) - Browser studio for AI video, image, and audio tools like image-to-video and lip sync, with a developer API.
+- [MartLLM](https://martllm.com/) - One API key and OpenAI-compatible API for generating video, images, music and speech from many models.
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) - MiniMax's open-weight video model that generates video with audio from text, first and last frames, or reference inputs.
 - [Opus Clip](https://www.opus.pro/) - Turns long videos and podcasts into captioned short clips.
 - [Pexo](https://pexo.ai/) - Conversational agent that turns a URL, file, or idea into a finished video.
