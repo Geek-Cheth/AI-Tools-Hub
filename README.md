@@ -324,6 +324,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 ### AI Image Services
 
 - [Artbreeder](https://www.artbreeder.com/) - Mixes and explores generated images collaboratively.
+- [BookCoversLab Coloring Book Creator](https://bookcoverslab.com/coloring-book-creator-kdp) - Generates coloring pages and lays them out as a print-ready KDP coloring book PDF.
 - [ClipDrop](https://clipdrop.co/) - Creates and edits product visuals in the browser.
 - [Craiyon](https://www.craiyon.com/) - Generates images from a text prompt in the browser.
 - [Gensbot](https://gensbot.com) - Turns a prompt into a design for custom printed merchandise.
