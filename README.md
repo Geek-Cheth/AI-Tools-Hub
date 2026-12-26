@@ -492,6 +492,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [QuestionPunk](https://www.questionpunk.com/) - Builds surveys and runs AI-moderated voice and chat interviews that ask follow-up questions, with response reports and cross-tabs.
 - [Recast Studio](https://recast.studio) - Repurposes podcasts into marketing clips and posts.
 - [Revenue Scout](https://revenuescout.ai/) - Finds public buying conversations and drafts replies for manual review and posting.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with free brand diagnostics, subreddit rule pre-checks, OpenAPI 3.1 REST API, and an open-source MIT stdio MCP server.
 - [Seventh Sense](https://www.theseventhsense.com/) - Picks send times for marketing email.
 - [Smartly](https://www.smartly.io/) - Creates and optimizes social ads.
 - [Taplio](https://taplio.com/) - Writes and schedules LinkedIn posts.
