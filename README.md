@@ -165,7 +165,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Remio](https://remio.ai/) - Local-first desktop app that indexes files, mail, and notes for personal search.
 - [ReMynd](https://remyndai.com/) - Lets you and your AI agents search past window activity and call transcripts on a Mac.
 - [Scape](https://scape.app/) - Desktop email client that drafts replies from mail, calendar, and local meeting recordings.
-- [Taskade](https://www.taskade.com/) - Outlines tasks, notes, and mind maps with AI assistance.
+- [Taskade](https://www.taskade.com/) - Connects apps built with Taskade Genesis to projects, AI agents, and automated workflows.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns videos, audio, and YouTube links into searchable transcripts.
 - [Weaver](https://weaver.app/) - Email and calendar assistant that tracks ongoing threads, pulls out to-dos, and drafts replies for you to approve.
 - [Zapier Agents](https://zapier.com/agents) - No-code agents that take actions across Zapier's connected apps.
@@ -403,6 +403,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Luma Dream Machine](https://lumalabs.ai/app) - Luma's web app and API for generating cinematic video.
 - [MAGI-2 (Sand.ai)](https://sand.ai/) - Sand.ai's video model for 30-second 1080p clips with synced audio, from text, image, or video prompts.
 - [Magic Hour](https://magichour.ai/) - Browser studio for AI video, image, and audio tools like image-to-video and lip sync, with a developer API.
+- [MartLLM](https://martllm.com/) - Lets developers generate video from text or images across multiple models with one API key.
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) - MiniMax's open-weight video model that generates video with audio from text, first and last frames, or reference inputs.
 - [Opus Clip](https://www.opus.pro/) - Turns long videos and podcasts into captioned short clips.
 - [Pexo](https://pexo.ai/) - Conversational agent that turns a URL, file, or idea into a finished video.
