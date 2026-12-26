@@ -203,6 +203,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 
 ## 💻 Code Generation with AI
 
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder) - MIT-licensed, agent-native full-stack builder for Cloudflare Workers, D1, and R2, with billing and A7s Analytics integration.
 - [AI2sql](https://ai2sql.io/) - Writes SQL queries from a plain-language question about your schema.
 - [Aider](https://aider.chat/) - Terminal pair programmer that edits a git repo and commits reviewable changes.
 - [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS coding assistant for IDE completions, chat, and AWS-specific guidance.
