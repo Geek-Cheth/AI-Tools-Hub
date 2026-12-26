@@ -349,6 +349,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Google Stitch](https://stitch.google.com/) - Google's AI design tool that generates mobile and web app UIs from a prompt.
 - [Kite](https://kite.new/) - Lets AI agents (Claude, Cursor, Codex) draw editable UI layers through a hosted MCP server in a design file the team edits live.
 - [Microsoft Designer](https://designer.microsoft.com/) - Generates social and marketing designs from a prompt.
+- [Nexior](https://studio.acedata.cloud/) - Self-hostable workspace for AI image generation and reference-image editing using a metered API.
 - [SVGStud.io](https://svgstud.io/main.html) - Generates, edits, and searches SVG graphics.
 
 ### Image Libraries
