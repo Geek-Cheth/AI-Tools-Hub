@@ -327,6 +327,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [ClipDrop](https://clipdrop.co/) - Creates and edits product visuals in the browser.
 - [Craiyon](https://www.craiyon.com/) - Generates images from a text prompt in the browser.
 - [Gensbot](https://gensbot.com) - Turns a prompt into a design for custom printed merchandise.
+- [Hang a Masterpiece](https://hangamasterpiece.com/your-room) - Suggests public-domain paintings, sizes and frames from a photo of your room, printed and framed to order.
 - [Human Generator](https://generated.photos/human-generator) - Generates photographs of synthetic people.
 - [Imagine by Magic Studio](https://magicstudio.com/ai-image-generator/) - Generates images from a text description.
 - [Lensa](https://lensa.app/) - Mobile editor that also generates personalized avatars.
