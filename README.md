@@ -74,7 +74,10 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [LM Studio](https://lmstudio.ai/) - Desktop app for downloading, chatting with, and serving local open models.
 - [Mercury (Inception)](https://www.inceptionlabs.ai/) - Inception's diffusion language models for fast reasoning and agents.
 - [MiniMax](https://www.minimax.io/) - Multimodal lab for language, video, and speech, with chat products and platform APIs.
+- [Mistral 5 Flash](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) - Open-weight preview model that edits code and calls tools to carry out multi-step tasks.
+- [Mistral 5 Nano](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) - Compact preview model that summarizes long documents and answers questions about images.
 - [Mistral AI](https://mistral.ai/) - European model lab offering open-weight and hosted language models; its chat and coding agent is now Mistral Vibe (formerly Le Chat).
+- [Muse Glimmer 1.5 (Meta)](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) - Runs locally to answer questions about text, images and video clips.
 - [Muse Spark Open (Meta)](https://dev.meta.ai/models/muse-spark-open) - Meta's open-weight multimodal model for coding and agent workflows.
 - [Ollama](https://ollama.com/) - Local runner for open language models, with a simple CLI and API.
 - [OpenAI API](https://developers.openai.com/api/docs) - API for OpenAI models, including GPT-6.3 Astra and Sol for reasoning and coding.
@@ -317,6 +320,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [GPT-Image-2.6 Sunburst](https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst) - OpenAI's image model generates and edits images from text prompts and reference images.
 - [Ideogram](https://ideogram.ai/) - Text-to-image model known for rendering typography and design layouts; 4.6 does precise multi-step edits at native 4K.
 - [Midjourney](https://www.midjourney.com/) - Image generation lab and product for prompt-based artwork, now on V9 with a thinking mode and a 4K upscaler.
+- [Muse Image 2 (Meta)](https://dev.meta.ai/models/muse-image) - Creates images from prompts and reference photos, then edits selected details with follow-up instructions.
 - [Recraft](https://www.recraft.ai/) - Image generator with brand controls and vector-friendly output.
 - [Stable Diffusion](https://huggingface.co/CompVis/stable-diffusion-v1-4) - Open text-to-image diffusion family, with many community checkpoints.
 - [World Labs](https://worldlabs.ai/) - Lab building models that perceive and generate 3D worlds.
@@ -405,6 +409,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Magic Hour](https://magichour.ai/) - Browser studio for AI video, image, and audio tools like image-to-video and lip sync, with a developer API.
 - [MartLLM](https://martllm.com/) - Lets developers generate video from text or images across multiple models with one API key.
 - [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) - MiniMax's open-weight video model that generates video with audio from text, first and last frames, or reference inputs.
+- [Muse Video 2 (Meta)](https://dev.meta.ai/models/muse-video) - Generates video with sound from text or images and can extend existing clips.
 - [Opus Clip](https://www.opus.pro/) - Turns long videos and podcasts into captioned short clips.
 - [Pexo](https://pexo.ai/) - Conversational agent that turns a URL, file, or idea into a finished video.
 - [Pika](https://pika.art/) - Creator studio for AI video, image, and audio.
