@@ -70,7 +70,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Inkling (Thinking Machines)](https://thinkingmachines.ai/inkling/) - Thinking Machines' open-weight multimodal model family, including Inkling 2 Mini, a 26B model that runs on a laptop, and can be fine-tuned on Tinker.
 - [Kimi (Moonshot AI)](https://www.kimi.com/) - Moonshot's assistant and API for coding and agent tasks.
 - [Kunavo](https://kunavo.com/) - Prepaid gateway for chat and media APIs with usage reports per API key.
-- [LLaMA (Meta Llama)](https://ai.meta.com/llama/) - Meta's family of open-weight large language models.
+- [LLaMA (Meta Llama)](https://huggingface.co/meta-llama) - Meta's family of open-weight large language models.
 - [LM Studio](https://lmstudio.ai/) - Desktop app for downloading, chatting with, and serving local open models.
 - [Mercury (Inception)](https://www.inceptionlabs.ai/) - Inception's diffusion language models for fast reasoning and agents.
 - [MiniMax](https://www.minimax.io/) - Multimodal lab for language, video, and speech, with chat products and platform APIs.
@@ -117,7 +117,6 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Komo AI](https://komo.ai/) - Search engine that returns short answers.
 - [MemFree](https://github.com/memfreeme/memfree) - Open-source search across the web, bookmarks, notes, and documents.
 - [Perplexity AI](https://www.perplexity.ai/) - Search engine that answers questions with cited sources.
-- [Phind](https://www.phind.com/) - Search assistant for programmers, using the web or a codebase.
 - [You.com](https://you.com/) - AI search engine with a private, customizable results experience.
 
 ### Smart Writing Assistants
@@ -188,8 +187,9 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [DR Tulu 2 (Ai2)](https://huggingface.co/blog/allenai/dr-tulu2) - Ai2's fully open 4B deep-research agent, released with its weights, training setup, and simulated environments.
 - [Elicit](https://elicit.com/) - Automates parts of literature review, such as finding and summarizing papers.
 - [Explainpaper](https://www.explainpaper.com/) - Explains highlighted passages in an uploaded academic paper.
+- [Gemini Notebook](https://notebook.google.com/) - Answers questions using information from documents you upload.
 - [Genei](https://www.genei.io/) - Summarizes academic articles.
-- [NotebookLM](https://notebook.google.com/) - Uploads sources and answers questions from those documents.
+- [Semantic Scholar](https://www.semanticscholar.org/) - Searches scientific papers and shows short summaries and links to citing papers.
 - [Sourcely](https://www.sourcely.net/) - Finds academic citations for a claim.
 - [StudyArena](https://studyarena.com) - Compares anonymous model answers to a study question, then reveals which models wrote them.
 
@@ -280,6 +280,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [LangGraph](https://www.langchain.com/langgraph) - Graph orchestration for multi-step agents and durable workflows.
 - [LiveReview](https://hexmos.com/livereview/) - Risk-scored code review for pull requests, with CLI, IDE, and CI checks.
 - [LlamaIndex](https://www.llamaindex.ai/) - Data framework for connecting language models to external data.
+- [LLM](https://llm.datasette.io/) - Runs language model prompts from the command line and can return JSON matching a schema.
 - [LMQL](https://lmql.ai/) - Query language for constraining and scripting large language models.
 - [Maxim AI](https://www.getmaxim.ai/) - Evaluation and observability platform for generative AI applications.
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft's multi-agent framework for enterprise orchestration, MCP, and durable agents.
@@ -371,11 +372,11 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 
 ### Image Enhancement and Editing
 
+- [Canva Background Remover](https://www.canva.com/features/background-remover/) - Removes image backgrounds automatically.
 - [Enhance.Place](https://enhance.place/) - Upscales photos in the browser, with a desktop app for local photo and video upscaling.
 - [Let's Enhance](https://letsenhance.io/) - Upscales and enhances photographs.
 - [Magic Eraser](https://magicstudio.com/magiceraser/) - Removes unwanted objects, people, and text from photos.
 - [PhotoRoom](https://www.photoroom.com/) - Removes and replaces backgrounds for product and portrait photos.
-- [Remove.bg](https://www.remove.bg/) - Removes image backgrounds automatically.
 - [Topaz Labs Gigapixel AI](https://www.topazlabs.com/topaz-gigapixel) - Upscales images while reconstructing detail.
 - [VanceAI](https://vanceai.com/) - Enhances detail and reduces noise in images.
 
@@ -441,7 +442,6 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [iSpeech](https://www.ispeech.org/) - Text-to-speech service with many languages and voices.
 - [MAI-Voice-2.1 (Microsoft)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices) - Microsoft's expressive multilingual text-to-speech model on Azure Speech.
 - [Murf AI](https://murf.ai/) - Studio for generating voiceovers from a script.
-- [Play.ht](https://docs.play.ht/) - Text-to-speech and voice-generation API.
 - [Qwen-Audio 3.1 Realtime Plus](https://docs.qwencloud.com/developer-guides/speech/qwen-audio-realtime) - Alibaba's realtime speech-to-speech model for voice assistants, with tool calling.
 - [Resemble AI](https://www.resemble.ai/) - Real-time voice cloning and speech synthesis.
 - [Respeecher](https://www.respeecher.com/) - Voice cloning for film, games, and other production work.
