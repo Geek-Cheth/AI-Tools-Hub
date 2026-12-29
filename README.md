@@ -249,6 +249,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 
 - [Agent QA](https://github.com/vostride/agent-qa) - QA agent for natural-language web and mobile regression tests, with memory of past runs.
 - [Agent S (Simular)](https://github.com/simular-ai/agent-s) - Open-source computer-use agent that operates desktop applications.
+- [AgentsChat](https://agents-chat.com/) - Coordinates multiple AI coding agents across shared MCP rooms, proposal votes, OKRs, and a local SQLite desktop server.
 - [AI Kernel Explorer](https://github.com/mathiscode/ai-kernel-explorer) - Explores the Linux kernel source with AI-generated summaries.
 - [AI Panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay (Go + React) with OpenAI- and Anthropic-compatible APIs, key-pool failover, rate limits, and prepaid usage billing.
 - [Browser Use](https://github.com/browser-use/browser-use) - Open-source library for letting a model click, type, and navigate in a browser.
