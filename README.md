@@ -424,6 +424,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Seedance 2.5 (ByteDance)](https://seed.bytedance.com/en/seedance2_5) - ByteDance Seed's video model for 30-second clips with audio and multimodal references.
 - [SpokesX](https://www.spokesx.com/) - Generates AI spokesperson and prompt-based videos with reusable actors and brand profiles.
 - [Synthesia](https://www.synthesia.io/) - Creates presenter videos from a script.
+- [Twistavo](https://twistavo.com/) - Replaces one to four people in an uploaded video and keeps the original set, movement, and sound.
 - [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, and render MP4.
 - [VEED Fabric H3](https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api) - API model that turns an image and an audio file into a lip-synced talking video, with prompt control over emotion and camera.
 
