@@ -169,6 +169,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Scape](https://scape.app/) - Desktop email client that drafts replies from mail, calendar, and local meeting recordings.
 - [Taskade](https://www.taskade.com/) - Connects apps built with Taskade Genesis to projects, AI agents, and automated workflows.
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that turns videos, audio, and YouTube links into searchable transcripts.
+- [TranscriptFetch](https://transcriptfetch.com) - Turns YouTube, TikTok, and Instagram links into timestamped text, running speech recognition when a video has no captions.
 - [Weaver](https://weaver.app/) - Email and calendar assistant that tracks ongoing threads, pulls out to-dos, and drafts replies for you to approve.
 - [Zapier Agents](https://zapier.com/agents) - No-code agents that take actions across Zapier's connected apps.
 
