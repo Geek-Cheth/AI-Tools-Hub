@@ -482,6 +482,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Brandwatch](https://www.brandwatch.com/) - Social listening and consumer research for marketing teams.
 - [Clearbit](https://clearbit.com/) - Enriches leads with company and contact data.
 - [Contentstack Canoe](https://canoe.contentstack.com/) - Checks how major chat assistants describe a brand and what to change.
+- [Google AI Overview Scraper (Apify)](https://apify.com/johnvc/google-ai-overview-api) - Returns the AI Overview Google shows for a search and the pages it cites, through an API or MCP.
 - [hiCreator](https://hicreator.ai/) - Turns a product link into an influencer campaign, finding creators and handling outreach, contracts, and payouts.
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes advertising and analytics data connected to an Improvado workspace, creates charts, and schedules reports.
 - [Jacquard](https://www.jacquard.com/) - Generates and optimizes brand and campaign copy; formerly Phrasee.
