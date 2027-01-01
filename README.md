@@ -482,6 +482,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Brandwatch](https://www.brandwatch.com/) - Social listening and consumer research for marketing teams.
 - [Clearbit](https://clearbit.com/) - Enriches leads with company and contact data.
 - [Contentstack Canoe](https://canoe.contentstack.com/) - Checks how major chat assistants describe a brand and what to change.
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Lets AI assistants list Eventtia events, register attendees, and check attendee check-in status.
 - [Google AI Overview API (johnvc)](https://apify.com/johnvc/google-ai-overview-api) - Checks whether Google shows an AI Overview for a query and returns its text and cited links.
 - [hiCreator](https://hicreator.ai/) - Turns a product link into an influencer campaign, finding creators and handling outreach, contracts, and payouts.
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes advertising and analytics data connected to an Improvado workspace, creates charts, and schedules reports.
