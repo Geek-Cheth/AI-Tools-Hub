@@ -142,6 +142,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Quick Creator](https://quickcreator.io) - Blog platform that drafts SEO-oriented posts.
 - [QuillBot](https://quillbot.com) - Paraphrases and rewrites existing text.
 - [Rytr](https://rytr.me/) - Writing assistant for short marketing and content drafts.
+- [StatementGrader](https://statementgrader.com/common-app-essay-grader/) - Checks a Common App essay against six criteria and flags sentences to revise.
 - [Unive AI](https://unive.ai/) - Reviews college application essays and suggests revisions to specific passages.
 - [Wordtune](https://www.wordtune.com/) - Rewrites sentences to adjust tone and clarity.
 - [Yomu](https://www.yomu.ai) - Writing assistant for students and academic papers.
