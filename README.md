@@ -98,6 +98,8 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 
 ### Chatbots
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc with API and Seb AI Studio for drafting and coding tasks.
+
 - [AICamp](https://aicamp.so/) - Shared conversational workspace for teams.
 - [Character.AI](https://character.ai/) - Create characters and chat with them.
 - [ChatGPT](https://chatgpt.com) - Conversational app for OpenAI models, with file uploads and workspace features.
