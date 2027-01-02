@@ -555,6 +555,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Scenario](https://www.scenario.com/) - Generates game art assets.
 - [Shotstack Workflows](https://shotstack.io/product/workflows/) - No-code workflows for generative media applications.
 - [SitePatent](https://sitepatent.com/) - Screened directory of new startups and AI tools, with a read-only MCP server.
+- [SpriteDash](https://spritedash.com/) - 2D game asset workbench for Godot 4 and Phaser 3 with style-locked sprite sheets, local pixel tools, and CC0 packs.
 - [Taranify](https://www.taranify.com) - Suggests music, shows, books, and food when you are unsure what you want.
 - [Telborg](https://telborg.com/) - Commercial intelligence on data centers, including deals, contacts, and industry news.
 - [Teleprompter](https://github.com/danielgross/teleprompter) - On-device meeting assistant that suggests quotes while you talk.
