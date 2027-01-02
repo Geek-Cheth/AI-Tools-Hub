@@ -401,6 +401,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [D-ID](https://www.d-id.com/) - Creates talking-avatar videos from a still image and a script.
 - [Editroom](https://github.com/robbietilton/editroom) - Free, open-source Mac video editor that makes edits from plain-language requests using Claude, ChatGPT, or a local model.
 - [Gemini Omni 1.2 Flash](https://deepmind.google/models/model-cards/gemini-omni-1-2-flash/) - Google video model for generating, editing, and extending clips with audio.
+- [GenPlenty](https://genplenty.com/image-to-video) - Estimates the credits needed to animate a still image at different video resolutions.
 - [Google Veo](https://deepmind.google/models/veo/) - Google's video-generation model for clips with synchronized audio.
 - [Hailuo (MiniMax)](https://hailuoai.video/) - MiniMax text-to-video and image-to-video studio.
 - [HeyGen](https://www.heygen.com/) - Talking-avatar videos for training, localization, and explainers, including Avatar 6.
