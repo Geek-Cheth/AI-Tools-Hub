@@ -550,6 +550,7 @@ Join the community! Contribute your favorite AI tools and help us grow. Found so
 - [Muse (Meta)](https://muse.ai/) - Personal AI agent from Meta that acts across connected apps.
 - [objekto](https://objekto.io/en) - Turns a text description, photo or sketch into an AI-designed 3D-printed object delivered to you (France only for now).
 - [Petals](https://github.com/bigscience-workshop/petals) - Runs large models collaboratively across volunteers' machines.
+- [PlotKip](https://plotkip.com/) - Browser-native 3D AI game maker and world builder with playable templates, HTML5 and GLB exports.
 - [PromptBase](https://promptbase.com/) - Marketplace for buying and selling prompts.
 - [PublicPrompts](https://publicprompts.art/) - Directory for browsing and submitting AI tools.
 - [Scenario](https://www.scenario.com/) - Generates game art assets.
